@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEC Gameday - Schedule</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <ul class="nav-list" id="navList">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="nav-cta" href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Full Season</p>
+                <h1>2026 SEC Football Schedule</h1>
+                <p class="lead">All times listed in Eastern Time.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <label class="search-label" for="schedule-search">Search the schedule</label>
+                <div class="schedule-controls">
+                    <input type="text" id="schedule-search" class="search-input" placeholder="Team or location">
+                    <button class="btn btn--outline btn--sm" id="sort-date-btn">Sort by Date</button>
+                </div>
+                <p class="result-msg" id="schedule-msg"></p>
+
+                <div class="table-wrap">
+                    <table class="schedule-table" id="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Matchup</th>
+                                <th>Time</th>
+                                <th>TV</th>
+                                <th>Location</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        <tr data-date="2026-08-29">
+                            <td>Sat, Aug 29</td>
+                            <td>Alabama vs Clemson</td>
+                            <td>8:00 PM</td>
+                            <td>ESPN</td>
+                            <td>Mercedes-Benz Stadium, Atlanta, GA</td>
+                        </tr>
+                        <tr data-date="2026-09-05">
+                            <td>Sat, Sep 5</td>
+                            <td>Georgia vs Oregon</td>
+                            <td>3:30 PM</td>
+                            <td>CBS</td>
+                            <td>Sanford Stadium, Athens, GA</td>
+                        </tr>
+                        <tr data-date="2026-09-12">
+                            <td>Sat, Sep 12</td>
+                            <td>Texas vs Michigan</td>
+                            <td>12:00 PM</td>
+                            <td>FOX</td>
+                            <td>Darrell K Royal Stadium, Austin, TX</td>
+                        </tr>
+                        <tr data-date="2026-09-19">
+                            <td>Sat, Sep 19</td>
+                            <td>LSU vs Florida</td>
+                            <td>7:00 PM</td>
+                            <td>ESPN</td>
+                            <td>Tiger Stadium, Baton Rouge, LA</td>
+                        </tr>
+                        <tr data-date="2026-09-26">
+                            <td>Sat, Sep 26</td>
+                            <td>South Carolina vs Kentucky</td>
+                            <td>12:00 PM</td>
+                            <td>SEC Network</td>
+                            <td>Williams-Brice Stadium, Columbia, SC</td>
+                        </tr>
+                        <tr data-date="2026-10-03">
+                            <td>Sat, Oct 3</td>
+                            <td>Tennessee vs Alabama</td>
+                            <td>3:30 PM</td>
+                            <td>CBS</td>
+                            <td>Neyland Stadium, Knoxville, TN</td>
+                        </tr>
+                        <tr data-date="2026-10-10">
+                            <td>Sat, Oct 10</td>
+                            <td>Texas vs Oklahoma</td>
+                            <td>12:00 PM</td>
+                            <td>ABC</td>
+                            <td>Cotton Bowl, Dallas, TX</td>
+                        </tr>
+                        <tr data-date="2026-10-17">
+                            <td>Sat, Oct 17</td>
+                            <td>Auburn vs Georgia</td>
+                            <td>3:30 PM</td>
+                            <td>CBS</td>
+                            <td>Jordan-Hare Stadium, Auburn, AL</td>
+                        </tr>
+                        <tr data-date="2026-10-24">
+                            <td>Sat, Oct 24</td>
+                            <td>Ole Miss vs LSU</td>
+                            <td>7:00 PM</td>
+                            <td>ESPN</td>
+                            <td>Vaught-Hemingway Stadium, Oxford, MS</td>
+                        </tr>
+                        <tr data-date="2026-10-31">
+                            <td>Sat, Oct 31</td>
+                            <td>Georgia vs Florida</td>
+                            <td>3:30 PM</td>
+                            <td>CBS</td>
+                            <td>EverBank Stadium, Jacksonville, FL</td>
+                        </tr>
+                        <tr data-date="2026-11-07">
+                            <td>Sat, Nov 7</td>
+                            <td>Alabama vs LSU</td>
+                            <td>3:30 PM</td>
+                            <td>CBS</td>
+                            <td>Tiger Stadium, Baton Rouge, LA</td>
+                        </tr>
+                        <tr data-date="2026-11-14">
+                            <td>Sat, Nov 14</td>
+                            <td>South Carolina vs Tennessee</td>
+                            <td>12:00 PM</td>
+                            <td>ESPN</td>
+                            <td>Williams-Brice Stadium, Columbia, SC</td>
+                        </tr>
+                        <tr data-date="2026-11-21">
+                            <td>Sat, Nov 21</td>
+                            <td>Texas A&amp;M vs Missouri</td>
+                            <td>7:00 PM</td>
+                            <td>SEC Network</td>
+                            <td>Kyle Field, College Station, TX</td>
+                        </tr>
+                        <tr data-date="2026-11-28">
+                            <td>Sat, Nov 28</td>
+                            <td>Alabama vs Auburn</td>
+                            <td>3:30 PM</td>
+                            <td>CBS</td>
+                            <td>Bryant-Denny Stadium, Tuscaloosa, AL</td>
+                        </tr>
+                        <tr class="championship" data-date="2026-12-05">
+                            <td>Sat, Dec 5</td>
+                            <td>SEC Championship Game</td>
+                            <td>4:00 PM</td>
+                            <td>CBS</td>
+                            <td>Mercedes-Benz Stadium, Atlanta, GA</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 SEC Gameday. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    <script src="script.js"></script>
+
+</body>
+</html>

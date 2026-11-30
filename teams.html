@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEC Gameday - Teams</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <ul class="nav-list" id="navList">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="nav-cta" href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">The Conference</p>
+                <h1>SEC Teams</h1>
+                <p class="lead">Select "View Stats" on any team to see their 2026 season stats.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <label class="search-label" for="team-search">Search teams</label>
+                <input type="text" id="team-search" class="search-input" placeholder="e.g. Gamecocks">
+                <p class="result-msg" id="team-msg"></p>
+
+                <ul class="card-grid" id="team-grid">
+                    <li class="card team-card">
+                        <h3>Alabama Crimson Tide</h3>
+                        <p>University of Alabama - Tuscaloosa, AL</p>
+                        <p>Stadium: Bryant-Denny Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 10-2 (6-2 SEC)</p>
+                            <p><strong>Ranking:</strong> #5 AP Poll</p>
+                            <p><strong>PPG:</strong> 34.2 | <strong>Opp PPG:</strong> 18.7</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Arkansas Razorbacks</h3>
+                        <p>University of Arkansas - Fayetteville, AR</p>
+                        <p>Stadium: Razorback Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 6-6 (3-5 SEC)</p>
+                            <p><strong>Ranking:</strong> Unranked</p>
+                            <p><strong>PPG:</strong> 24.1 | <strong>Opp PPG:</strong> 25.3</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Auburn Tigers</h3>
+                        <p>Auburn University - Auburn, AL</p>
+                        <p>Stadium: Jordan-Hare Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 7-5 (4-4 SEC)</p>
+                            <p><strong>Ranking:</strong> #24 AP Poll</p>
+                            <p><strong>PPG:</strong> 27.8 | <strong>Opp PPG:</strong> 22.1</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Florida Gators</h3>
+                        <p>University of Florida - Gainesville, FL</p>
+                        <p>Stadium: Ben Hill Griffin Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 7-5 (4-4 SEC)</p>
+                            <p><strong>Ranking:</strong> Unranked</p>
+                            <p><strong>PPG:</strong> 26.5 | <strong>Opp PPG:</strong> 23.9</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Georgia Bulldogs</h3>
+                        <p>University of Georgia - Athens, GA</p>
+                        <p>Stadium: Sanford Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 11-1 (8-0 SEC)</p>
+                            <p><strong>Ranking:</strong> #1 AP Poll</p>
+                            <p><strong>PPG:</strong> 38.4 | <strong>Opp PPG:</strong> 14.2</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Kentucky Wildcats</h3>
+                        <p>University of Kentucky - Lexington, KY</p>
+                        <p>Stadium: Kroger Field</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 5-7 (2-6 SEC)</p>
+                            <p><strong>Ranking:</strong> Unranked</p>
+                            <p><strong>PPG:</strong> 21.3 | <strong>Opp PPG:</strong> 26.8</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>LSU Tigers</h3>
+                        <p>Louisiana State University - Baton Rouge, LA</p>
+                        <p>Stadium: Tiger Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 9-3 (5-3 SEC)</p>
+                            <p><strong>Ranking:</strong> #11 AP Poll</p>
+                            <p><strong>PPG:</strong> 33.1 | <strong>Opp PPG:</strong> 20.5</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Mississippi State Bulldogs</h3>
+                        <p>Mississippi State University - Starkville, MS</p>
+                        <p>Stadium: Davis Wade Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 4-8 (1-7 SEC)</p>
+                            <p><strong>Ranking:</strong> Unranked</p>
+                            <p><strong>PPG:</strong> 19.6 | <strong>Opp PPG:</strong> 28.4</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Missouri Tigers</h3>
+                        <p>University of Missouri - Columbia, MO</p>
+                        <p>Stadium: Faurot Field</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 8-4 (5-3 SEC)</p>
+                            <p><strong>Ranking:</strong> #18 AP Poll</p>
+                            <p><strong>PPG:</strong> 29.0 | <strong>Opp PPG:</strong> 21.7</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Oklahoma Sooners</h3>
+                        <p>University of Oklahoma - Norman, OK</p>
+                        <p>Stadium: Gaylord Family Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 6-6 (3-5 SEC)</p>
+                            <p><strong>Ranking:</strong> Unranked</p>
+                            <p><strong>PPG:</strong> 25.4 | <strong>Opp PPG:</strong> 24.1</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Ole Miss Rebels</h3>
+                        <p>University of Mississippi - Oxford, MS</p>
+                        <p>Stadium: Vaught-Hemingway Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 9-3 (5-3 SEC)</p>
+                            <p><strong>Ranking:</strong> #9 AP Poll</p>
+                            <p><strong>PPG:</strong> 35.7 | <strong>Opp PPG:</strong> 19.3</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>South Carolina Gamecocks</h3>
+                        <p>University of South Carolina - Columbia, SC</p>
+                        <p>Stadium: Williams-Brice Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 7-5 (4-4 SEC)</p>
+                            <p><strong>Ranking:</strong> #25 AP Poll</p>
+                            <p><strong>PPG:</strong> 28.3 | <strong>Opp PPG:</strong> 22.6</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Tennessee Volunteers</h3>
+                        <p>University of Tennessee - Knoxville, TN</p>
+                        <p>Stadium: Neyland Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 10-2 (6-2 SEC)</p>
+                            <p><strong>Ranking:</strong> #6 AP Poll</p>
+                            <p><strong>PPG:</strong> 36.1 | <strong>Opp PPG:</strong> 17.5</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Texas Longhorns</h3>
+                        <p>University of Texas - Austin, TX</p>
+                        <p>Stadium: Darrell K Royal Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 11-1 (7-1 SEC)</p>
+                            <p><strong>Ranking:</strong> #3 AP Poll</p>
+                            <p><strong>PPG:</strong> 37.9 | <strong>Opp PPG:</strong> 15.8</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Texas A&amp;M Aggies</h3>
+                        <p>Texas A&amp;M University - College Station, TX</p>
+                        <p>Stadium: Kyle Field</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 8-4 (5-3 SEC)</p>
+                            <p><strong>Ranking:</strong> #16 AP Poll</p>
+                            <p><strong>PPG:</strong> 30.2 | <strong>Opp PPG:</strong> 21.0</p>
+                        </div>
+                    </li>
+                    <li class="card team-card">
+                        <h3>Vanderbilt Commodores</h3>
+                        <p>Vanderbilt University - Nashville, TN</p>
+                        <p>Stadium: FirstBank Stadium</p>
+                        <button class="btn btn--outline btn--sm stats-btn" aria-expanded="false">View Stats</button>
+                        <div class="team-stats">
+                            <p><strong>Record:</strong> 3-9 (1-7 SEC)</p>
+                            <p><strong>Ranking:</strong> Unranked</p>
+                            <p><strong>PPG:</strong> 17.4 | <strong>Opp PPG:</strong> 31.2</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 SEC Gameday. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    <script src="script.js"></script>
+
+</body>
+</html>

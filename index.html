@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEC Gameday - Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <ul class="nav-list" id="navList">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="nav-cta" href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">2026 Season</p>
+                    <h1>Your Home for <span>SEC Football</span></h1>
+                    <p>Scores, schedules, player insights, and in-depth SEC news all in one place.</p>
+                    <div class="btn-row">
+                        <a class="btn" href="schedule.html">View Schedule</a>
+                        <a class="btn btn--outline" href="teams.html">Explore Teams</a>
+                    </div>
+                </div>
+                <img class="hero-logo" src="images/logo.svg" alt="SEC Gameday logo" width="200" height="230">
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Live SEC Scores</h2>
+                <p class="lead">Real-time scores pulled from ESPN. Updates every minute.</p>
+                <button class="btn btn--outline btn--sm" id="refresh-scores">Refresh Scores</button>
+                <p class="result-msg" id="scores-msg"></p>
+                <ul class="card-grid" id="live-scores"></ul>
+            </div>
+        </section>
+
+        <section class="section section--alt">
+            <div class="container">
+                <h2 class="section-title">Next Big Game</h2>
+                <p class="lead">Counting down to kickoff.</p>
+                <div class="countdown-game">
+                    <h3>SEC Championship Game</h3>
+                    <p>Sat, Dec 5 at 4:00 PM ET - Mercedes-Benz Stadium, Atlanta</p>
+                </div>
+                <div class="countdown" id="countdown">
+                    <div class="countdown-box"><span id="days">00</span><small>Days</small></div>
+                    <div class="countdown-box"><span id="hours">00</span><small>Hours</small></div>
+                    <div class="countdown-box"><span id="minutes">00</span><small>Min</small></div>
+                    <div class="countdown-box"><span id="seconds">00</span><small>Sec</small></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">SEC by the Numbers</h2>
+                <p class="lead">The biggest conference in college football, at a glance.</p>
+                <ul class="stats">
+                    <li class="stat"><strong>16</strong> <span>Teams</span></li>
+                    <li class="stat"><strong>80+</strong> <span>Games Per Season</span></li>
+                    <li class="stat"><strong>14</strong> <span>Weeks of Football</span></li>
+                    <li class="stat"><strong>1</strong> <span>Conference Champion</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section--alt">
+            <div class="container">
+                <h2 class="section-title">Featured Matchups</h2>
+                <p class="lead">The games everyone is talking about this season.</p>
+                <ul class="card-grid">
+                    <li class="card matchup">
+                        <span class="tag">November 7</span>
+                        <h3>Alabama <span class="vs">vs</span> LSU</h3>
+                        <p>Saturday, November 7 | 3:30 PM ET</p>
+                        <p>TV: CBS | Tiger Stadium, Baton Rouge, LA</p>
+                    </li>
+                    <li class="card matchup">
+                        <span class="tag">October 31</span>
+                        <h3>Georgia <span class="vs">vs</span> Florida</h3>
+                        <p>Saturday, October 31 | 3:30 PM ET</p>
+                        <p>TV: CBS | EverBank Stadium, Jacksonville, FL</p>
+                    </li>
+                    <li class="card matchup">
+                        <span class="tag">October 10</span>
+                        <h3>Texas <span class="vs">vs</span> Oklahoma</h3>
+                        <p>Saturday, October 10 | 12:00 PM ET</p>
+                        <p>TV: ABC | Cotton Bowl, Dallas, TX</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Latest News</h2>
+                <p class="lead">Fresh stories from around the conference.</p>
+                <ul class="card-grid">
+                    <li class="card">
+                        <span class="tag">Rankings</span>
+                        <h3>SEC Power Rankings: Week 10 Shakeup</h3>
+                        <p>After a weekend full of upsets, the SEC power rankings see some big changes heading into November.</p>
+                        <a class="card-link" href="news.html">Read More</a>
+                    </li>
+                    <li class="card">
+                        <span class="tag">Playoffs</span>
+                        <h3>Playoff Picture: Which SEC Teams Are In?</h3>
+                        <p>With the expanded College Football Playoff, multiple SEC teams are projected to make the cut this year.</p>
+                        <a class="card-link" href="news.html">Read More</a>
+                    </li>
+                    <li class="card">
+                        <span class="tag">Injury Report</span>
+                        <h3>Key Players to Watch This Week</h3>
+                        <p>Several SEC stars are dealing with injuries heading into crucial conference matchups.</p>
+                        <a class="card-link" href="news.html">Read More</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 SEC Gameday. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    <script src="script.js"></script>
+
+</body>
+</html>

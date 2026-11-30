@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 230" role="img" aria-labelledby="t">
+  <title id="t">SEC Gameday shield logo</title>
+  <path d="M100 6 190 36v74c0 58-38 96-90 114C48 206 10 168 10 110V36Z" fill="#140f2e" stroke="#e8b826" stroke-width="8"/>
+  <path d="M100 26 170 50v58c0 46-29 77-70 92-41-15-70-46-70-92V50Z" fill="none" stroke="#e8b826" stroke-opacity=".35" stroke-width="3"/>
+  <ellipse cx="100" cy="88" rx="34" ry="20" fill="#e8b826"/>
+  <path d="M84 88h32M92 82v12M100 82v12M108 82v12" stroke="#140f2e" stroke-width="3" stroke-linecap="round"/>
+  <text x="100" y="150" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff">SEC</text>
+  <text x="100" y="178" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4" fill="#e8b826">GAMEDAY</text>
+</svg>

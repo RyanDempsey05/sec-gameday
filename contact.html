@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEC Gameday - Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <ul class="nav-list" id="navList">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="nav-cta" href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Get in Touch</p>
+                <h1>Contact Us</h1>
+                <p class="lead">Have a question or feedback? We would love to hear from you.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container split">
+                <div class="form-card">
+                    <h2>Contact Information</h2>
+                    <p>Reach out to us through any of the following channels.</p>
+                    <ul class="info-list">
+                        <li><strong>Email:</strong> info@secgameday.com</li>
+                        <li><strong>Phone:</strong> (803) 555-0362</li>
+                        <li><strong>Location:</strong> Columbia, SC</li>
+                        <li><strong>Hours:</strong> Mon - Fri, 9 AM - 5 PM ET</li>
+                    </ul>
+                </div>
+
+                <div class="card form-card">
+                    <h2>Send Us a Message</h2>
+                    <form class="form" id="contact-form">
+                        <div class="field">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" placeholder="Your name">
+                            <span class="error-text" id="contact-name-error"></span>
+                        </div>
+                        <div class="field">
+                            <label for="contact-email">Email</label>
+                            <input type="text" id="contact-email" placeholder="Your email">
+                            <span class="error-text" id="contact-email-error"></span>
+                        </div>
+                        <div class="field">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="5" placeholder="Your message"></textarea>
+                            <span class="error-text" id="contact-message-error"></span>
+                        </div>
+                        <button class="btn btn--full" type="submit">Send Message</button>
+                        <div class="form-feedback" id="contact-feedback"></div>
+                        <p class="form-note">Demo only: messages are not actually sent.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 SEC Gameday. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    <script src="script.js"></script>
+
+</body>
+</html>

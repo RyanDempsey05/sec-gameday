@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEC Gameday - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <ul class="nav-list" id="navList">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="nav-cta" href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Your Account</p>
+                <h1>Login / Register</h1>
+                <p class="lead">Sign in to your account, or create one to get started.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container auth-layout">
+                <div class="card form-card">
+                    <h2>Sign In</h2>
+                    <p>Log in to your SEC Gameday account.</p>
+                    <form class="form" id="login-form">
+                        <div class="field">
+                            <label for="login-email">Email</label>
+                            <input type="text" id="login-email" placeholder="Enter your email">
+                            <span class="error-text" id="login-email-error"></span>
+                        </div>
+                        <div class="field">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" placeholder="Enter your password">
+                            <span class="error-text" id="login-password-error"></span>
+                        </div>
+                        <button class="btn btn--full" type="submit">Sign In</button>
+                        <div class="form-feedback" id="login-feedback"></div>
+                        <p class="form-note">Demo only: sign in is simulated and no real accounts are created.</p>
+                    </form>
+                    <button class="btn btn--outline btn--sm" id="forgot-btn" type="button" aria-expanded="false">Forgot your password?</button>
+                    <form class="form" id="recover-form" hidden>
+                        <div class="field">
+                            <label for="recover-email">Enter your account email</label>
+                            <input type="text" id="recover-email" placeholder="Enter your email">
+                            <span class="error-text" id="recover-email-error"></span>
+                        </div>
+                        <button class="btn btn--full" type="submit">Send Reset Link</button>
+                        <div class="form-feedback" id="recover-feedback"></div>
+                    </form>
+                </div>
+
+                <div class="card form-card">
+                    <h2>Create an Account</h2>
+                    <p>New to SEC Gameday? Sign up to get started.</p>
+                    <form class="form" id="register-form">
+                        <div class="field">
+                            <label for="register-name">Full Name</label>
+                            <input type="text" id="register-name" placeholder="Enter your name">
+                            <span class="error-text" id="register-name-error"></span>
+                        </div>
+                        <div class="field">
+                            <label for="register-email">Email</label>
+                            <input type="text" id="register-email" placeholder="Enter your email">
+                            <span class="error-text" id="register-email-error"></span>
+                        </div>
+                        <div class="field">
+                            <label for="register-password">Password</label>
+                            <input type="password" id="register-password" placeholder="Create a password">
+                            <span class="error-text" id="register-password-error"></span>
+                        </div>
+                        <div class="field">
+                            <label for="register-confirm">Confirm Password</label>
+                            <input type="password" id="register-confirm" placeholder="Confirm your password">
+                            <span class="error-text" id="register-confirm-error"></span>
+                        </div>
+                        <button class="btn btn--outline btn--full" type="submit">Create Account</button>
+                        <div class="form-feedback" id="register-feedback"></div>
+                        <p class="form-note">Demo only: registration is simulated.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 SEC Gameday. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    <script src="script.js"></script>
+
+</body>
+</html>

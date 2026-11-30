@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEC Gameday - News</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+            <ul class="nav-list" id="navList">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="nav-cta" href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Stay Updated</p>
+                <h1>SEC Football News</h1>
+                <p class="lead">The latest stories from around the conference.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="filter-bar" id="news-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="rankings">Rankings</button>
+                    <button class="filter-btn" data-filter="playoffs">Playoffs</button>
+                    <button class="filter-btn" data-filter="injury">Injury Report</button>
+                    <button class="filter-btn" data-filter="recruiting">Recruiting</button>
+                    <button class="filter-btn" data-filter="recap">Game Recap</button>
+                    <button class="filter-btn" data-filter="analysis">Analysis</button>
+                </div>
+                <p class="result-msg" id="news-msg"></p>
+
+                <ul class="card-grid" id="news-grid">
+                    <li class="card news-card" data-category="rankings">
+                        <span class="tag">Rankings</span>
+                        <h3>SEC Power Rankings: Week 10 Shakeup</h3>
+                        <p>After a weekend full of upsets, the SEC power rankings see some big changes heading into November. Georgia holds steady at the top, but Alabama and Texas are closing the gap fast.</p>
+                        <p class="lead">November 3, 2026</p>
+                    </li>
+                    <li class="card news-card" data-category="playoffs">
+                        <span class="tag">Playoffs</span>
+                        <h3>Playoff Picture: Which SEC Teams Are In?</h3>
+                        <p>With the expanded College Football Playoff, multiple SEC teams are projected to make the cut. Current projections show three SEC teams in the bracket with a fourth on the bubble.</p>
+                        <p class="lead">November 1, 2026</p>
+                    </li>
+                    <li class="card news-card" data-category="injury">
+                        <span class="tag">Injury Report</span>
+                        <h3>Key Players to Watch This Week</h3>
+                        <p>Several SEC stars are dealing with injuries heading into crucial conference matchups. We break down who is expected to play and who might sit out this weekend.</p>
+                        <p class="lead">October 30, 2026</p>
+                    </li>
+                    <li class="card news-card" data-category="recruiting">
+                        <span class="tag">Recruiting</span>
+                        <h3>Top 2027 Recruits Visiting SEC Campuses</h3>
+                        <p>The recruiting trail heats up as several five-star prospects from the class of 2027 schedule official visits to SEC schools this month. Georgia and Alabama lead the pack.</p>
+                        <p class="lead">October 28, 2026</p>
+                    </li>
+                    <li class="card news-card" data-category="recap">
+                        <span class="tag">Game Recap</span>
+                        <h3>Tennessee Upsets Alabama in Overtime Thriller</h3>
+                        <p>In one of the most dramatic games of the season, Tennessee pulled off a stunning upset over Alabama in a double-overtime classic at Neyland Stadium.</p>
+                        <p class="lead">October 25, 2026</p>
+                    </li>
+                    <li class="card news-card" data-category="analysis">
+                        <span class="tag">Analysis</span>
+                        <h3>Midseason Awards: SEC MVP Candidates</h3>
+                        <p>We are halfway through the season and several players have separated themselves from the pack. Here is our look at the top candidates for SEC Player of the Year.</p>
+                        <p class="lead">October 20, 2026</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo" href="index.html">SEC <span>GAMEDAY</span></a>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="teams.html">Teams</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 SEC Gameday. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    <script src="script.js"></script>
+
+</body>
+</html>
