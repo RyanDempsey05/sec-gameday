@@ -52,5 +52,8 @@ Tested with an automated browser (Playwright) and by hand in Safari and Chrome:
 - Live scores depend on ESPN's free public endpoint, which is unofficial and could change.
 
 ## Contributions
-- **Gabe Alvey:** Figma design and prototype, the CSS stylesheet (colors, grid layouts, responsive design, logo animation), the schedule and teams pages, and design review.
-- **Ryan Dempsey:** HTML structure, all JavaScript features, the live scores API integration, testing, and GitHub Pages deployment.
+Gabe Alvey and Ryan Dempsey worked on every part of the project together rather than splitting it up. We both:
+- Planned the site and designed it in Figma
+- Wrote the HTML, CSS, and JavaScript for all 7 pages
+- Built the ESPN live scores feature
+- Tested the site, fixed the Milestone 6 feedback, and deployed it to GitHub Pages
